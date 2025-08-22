@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL&GO - Skip the Queue, Scan & Go</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .phone-mockup {
+            background: linear-gradient(145deg, #f0f0f0, #cacaca);
+            border-radius: 25px;
+            padding: 8px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .phone-screen {
+            background: #1a1a1a;
+            border-radius: 18px;
+            aspect-ratio: 9/19.5;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .scan-animation {
+            animation: scan 2s ease-in-out infinite;
+        }
+        
+        @keyframes scan {
+            0%, 100% { transform: translateY(-20px); opacity: 0.3; }
+            50% { transform: translateY(20px); opacity: 1; }
+        }
+        
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .cta-button {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background: linear-gradient(135deg, #ee5a24, #ff6b6b);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(238, 90, 36, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-purple-600">📱 AL&GO</div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#features" class="text-gray-600 hover:text-purple-600 transition-colors">Features</a>
+                    <a href="#how-it-works" class="text-gray-600 hover:text-purple-600 transition-colors">How it Works</a>
+                    <a href="#retailers" class="text-gray-600 hover:text-purple-600 transition-colors">For Retailers</a>
+                    <a href="#contact" class="text-gray-600 hover:text-purple-600 transition-colors">Contact</a>
+                </div>
+                <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                        Skip the Queue,<br>
+                        <span class="text-yellow-300">Scan & Go!</span>
+                    </h1>
+                    <p class="text-xl mb-8 text-purple-100 leading-relaxed">
+                        Transform your shopping experience with our revolutionary scan and go technology. 
+                        Shop faster, pay instantly, and walk out with confidence.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="cta-button text-white px-8 py-4 rounded-xl font-semibold text-lg">
+                            Download App
+                        </button>
+                        <button class="border-2 border-white text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-white hover:text-purple-600 transition-all">
+                            Watch Demo
+                        </button>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="phone-mockup w-64">
+                        <div class="phone-screen flex flex-col items-center justify-center text-white p-6">
+                            <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mb-4">
+                                <span class="text-2xl">📷</span>
+                            </div>
+                            <div class="scan-animation w-full h-1 bg-red-500 mb-4 rounded"></div>
+                            <div class="text-center">
+                                <div class="text-sm text-gray-300 mb-2">Scanning...</div>
+                                <div class="text-lg font-semibold">Organic Bananas</div>
+                                <div class="text-green-400 text-xl">$2.99</div>
+                            </div>
+                            <div class="mt-6 w-full bg-green-500 text-center py-2 rounded-lg text-sm font-semibold">
+                                Added to Cart ✓
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Why Choose AL&GO?</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    We're making shopping as simple as it should be. No more waiting, no more hassle.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="feature-card bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-2xl">
+                    <div class="w-16 h-16 bg-blue-500 rounded-xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">⚡</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Lightning Fast</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Scan items as you shop and pay instantly through the app. 
+                        Cut your shopping time in half.
+                    </p>
+                </div>
+                
+                <div class="feature-card bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-2xl">
+                    <div class="w-16 h-16 bg-green-500 rounded-xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">🔒</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Secure Payments</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Bank-level security with encrypted transactions. 
+                        Your payment information is always protected.
+                    </p>
+                </div>
+                
+                <div class="feature-card bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-2xl">
+                    <div class="w-16 h-16 bg-purple-500 rounded-xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">🎯</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Smart Shopping</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Get personalized deals, track spending, and never forget 
+                        an item with our smart shopping lists.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">How It Works</h2>
+                <p class="text-xl text-gray-600">Three simple steps to revolutionize your shopping</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl text-white font-bold">1</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Scan Items</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Use your phone camera to scan product barcodes as you shop. 
+                        Items are automatically added to your cart.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl text-white font-bold">2</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Pay in App</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Review your cart and pay securely through the app using 
+                        your preferred payment method.
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl text-white font-bold">3</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Walk Out</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Show your digital receipt at the exit and you're done! 
+                        No queues, no waiting, just go.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-purple-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold mb-2">2M+</div>
+                    <div class="text-purple-200">Happy Shoppers</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-2">500+</div>
+                    <div class="text-purple-200">Partner Stores</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-2">75%</div>
+                    <div class="text-purple-200">Time Saved</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold mb-2">99.9%</div>
+                    <div class="text-purple-200">Uptime</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founders Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Meet the Visionaries</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    The passionate team behind AL&GO, dedicated to revolutionizing the retail experience
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Founder -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="text-center mb-6">
+                        <div class="w-28 h-28 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-3xl text-white">👨‍💼</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Alex Thompson</h3>
+                        <p class="text-purple-600 font-semibold mb-4">Founder & CEO</p>
+                    </div>
+                    <div class="space-y-4">
+                        <p class="text-gray-600 leading-relaxed text-sm">
+                            Former retail technology executive with 15+ years of experience at Amazon and Target. 
+                            Alex witnessed firsthand the frustrations of traditional checkout processes and envisioned 
+                            a seamless shopping future.
+                        </p>
+                        <div class="bg-purple-50 p-3 rounded-lg">
+                            <p class="text-purple-800 italic text-sm">
+                                "Every minute spent waiting in line is a minute stolen from what matters most."
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap gap-1">
+                            <span class="bg-gray-100 text-gray-700 px-2 py-1 rounded-full text-xs">Stanford MBA</span>
+                            <span class="bg-gray-100 text-gray-700 px-2 py-1 rounded-full text-xs">Ex-Amazon</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Co-founder 1 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="text-center mb-6">
+                        <div class="w-28 h-28 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-3xl text-white">👩‍💻</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Sarah Chen</h3>
+                        <p class="text-blue-600 font-semibold mb-4">Co-Founder & CTO</p>
+                    </div>
+                    <div class="space-y-4">
+                        <p class="text-gray-600 leading-relaxed text-sm">
+                            Brilliant software architect and former Google engineer specializing in mobile applications 
+                            and computer vision. Sarah's technical expertise made the AL&GO vision a reality with 
+                            cutting-edge barcode recognition technology.
+                        </p>
+                        <div class="bg-blue-50 p-3 rounded-lg">
+                            <p class="text-blue-800 italic text-sm">
+                                "Technology should be invisible and intuitive. The best apps are the ones you don't think about."
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap gap-1">
+                            <span class="bg-gray-100 text-gray-700 px-2 py-1 rounded-full text-xs">MIT CS</span>
+                            <span class="bg-gray-100 text-gray-700 px-2 py-1 rounded-full text-xs">Ex-Google</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Co-founder 2 -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="text-center mb-6">
+                        <div class="w-28 h-28 bg-gradient-to-br from-green-400 to-green-600 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-3xl text-white">👨‍🎯</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Marcus Rodriguez</h3>
+                        <p class="text-green-600 font-semibold mb-4">Co-Founder & COO</p>
+                    </div>
+                    <div class="space-y-4">
+                        <p class="text-gray-600 leading-relaxed text-sm">
+                            Operations mastermind with extensive experience scaling retail partnerships at Uber and Stripe. 
+                            Marcus built the infrastructure that allows AL&GO to seamlessly integrate with hundreds of 
+                            retail partners worldwide.
+                        </p>
+                        <div class="bg-green-50 p-3 rounded-lg">
+                            <p class="text-green-800 italic text-sm">
+                                "Great technology means nothing without flawless execution. We make it work, everywhere."
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap gap-1">
+                            <span class="bg-gray-100 text-gray-700 px-2 py-1 rounded-full text-xs">Wharton MBA</span>
+                            <span class="bg-gray-100 text-gray-700 px-2 py-1 rounded-full text-xs">Ex-Stripe</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Company Story -->
+            <div class="mt-16 bg-white rounded-2xl p-8 shadow-lg max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">Our Story</h3>
+                <div class="prose prose-lg mx-auto text-gray-600">
+                    <p class="leading-relaxed mb-4">
+                        AL&GO was born from a simple frustration: waiting in endless checkout lines during a busy Saturday 
+                        grocery run. Alex, Sarah, and Marcus met at a retail technology conference in 2022, where they discovered 
+                        their shared vision of making shopping effortless.
+                    </p>
+                    <p class="leading-relaxed mb-4">
+                        Combining Alex's deep retail industry knowledge, Sarah's technical prowess, and Marcus's operational 
+                        expertise, they spent months perfecting the scanning technology and building partnerships with 
+                        forward-thinking retailers. Today, AL&GO serves over 2 million users across 500+ stores.
+                    </p>
+                    <p class="leading-relaxed">
+                        Our mission remains simple: give people their time back by eliminating the friction in everyday shopping. 
+                        We believe the future of retail is seamless, personal, and delightfully simple.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-gray-900 mb-6">
+                Ready to Transform Your Shopping?
+            </h2>
+            <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                Join millions of shoppers who've already discovered the future of retail. 
+                Download AL&GO today and never wait in line again.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="cta-button text-white px-8 py-4 rounded-xl font-semibold text-lg">
+                    📱 Download for iOS
+                </button>
+                <button class="cta-button text-white px-8 py-4 rounded-xl font-semibold text-lg">
+                    🤖 Download for Android
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">📱 AL&GO</div>
+                    <p class="text-gray-400 leading-relaxed">
+                        Making shopping faster, easier, and more enjoyable for everyone.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Product</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Features</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Security</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Press</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 AL&GO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+
+        // Button click handlers
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function() {
+                if (this.textContent.includes('Download')) {
+                    alert('Redirecting to app store...');
+                } else if (this.textContent.includes('Demo')) {
+                    alert('Demo video would play here!');
+                } else if (this.textContent.includes('Get Started')) {
+                    document.querySelector('#features').scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9731fb9f0408e3a6',t:'MTc1NTg2MTY0Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
